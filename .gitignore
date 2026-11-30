@@ -1,0 +1,55 @@
+# --- SQL / database dumps ---
+*.sql
+*.sql.gz
+*.dump
+*.sqlite
+*.sqlite3
+*.db
+*.bak
+
+# --- Environment files ---
+.env
+.env.*
+!.env.example
+*.env
+
+# --- Credentials & secrets ---
+credentials.json
+credentials*.json
+service-account*.json
+*-credentials.json
+secrets.json
+*.yaml
+*.yml
+*.secret
+.secrets/
+.netrc
+.npmrc
+.pypirc
+.aws/
+.gcloud/
+
+# --- Config folders (any directory whose name contains "config") ---
+*config*/
+
+# --- Keys & certificates ---
+*.pem
+*.key
+*.p12
+*.pfx
+*.crt
+*.cer
+*.jks
+*.keystore
+id_rsa*
+id_ed25519*
+*.ppk
+
+# --- Local editor / tool settings ---
+.claude/settings.local.json
+.vscode/
+.idea/
+
+# --- OS files ---
+.DS_Store
+Thumbs.db
